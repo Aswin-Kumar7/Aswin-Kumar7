@@ -1,5 +1,5 @@
 {
-  "active": 102,
+  "active": 103,
   "best_week": 169,
   "by_repo": [
     [
@@ -8,11 +8,7 @@
     ],
     [
       "Python",
-      4
-    ],
-    [
-      "Dart",
-      2
+      5
     ],
     [
       "HTML",
@@ -21,31 +17,35 @@
     [
       "JavaScript",
       2
+    ],
+    [
+      "Dart",
+      1
     ]
   ],
   "by_size": [
     [
       "TypeScript",
-      8741381
+      8836943
     ],
     [
       "Python",
-      5093862
+      5443369
     ],
     [
       "Dart",
-      2614988
+      2751391
     ],
     [
       "JavaScript",
-      1091482
+      1094083
     ],
     [
       "HTML",
-      746252
+      746554
     ]
   ],
-  "current": 1,
+  "current": 2,
   "hackathons": [
     {
       "event": "IIT Madras \u00b7 BIMSTEC Hackathon",
@@ -90,7 +90,7 @@
       "year": "2026"
     }
   ],
-  "last_day": "2026-11-28",
+  "last_day": "2026-11-29",
   "longest": 13,
-  "total": 885
+  "total": 897
 }
